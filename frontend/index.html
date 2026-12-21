@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>ExoSignal · AstraForge Labs</title>
+<link rel="stylesheet" href="./lab.css">
+<script type="module" src="./app.js"></script>
+</head>
+<body class="exo">
+<a class="skip" href="#main">Skip to laboratory</a>
+<header><div class="mast"><a class="brand" href="./">AstraForge Labs / ExoSignal</a><nav aria-label="Page"><a href="#workbench">Workbench</a><a href="#evidence">Validation</a><a href="https://exoplanetarchive.ipac.caltech.edu/docs/Kepler_KOI_docs.html">Data source</a></nav></div></header>
+<main id="main">
+<div class="hero"><div class="kicker">Astronomy / Transit photometry</div><h1>ExoSignal</h1><p class="lede">Fold real Kepler light curves, inspect their periodograms, and compare transit recovery as photometric noise rises.</p></div>
+<p id="status" role="status">Loading experimental results…</p>
+<div id="app" hidden>
+<section class="workbench" id="workbench" aria-label="ExoSignal workbench"><div class="controls"><h2>Target inspection</h2>
+<label for="target">Kepler target<select id="target"></select></label>
+<label for="view">Chart view<select id="view"><option value="fold">Phase-folded transit</option><option value="time">Time series</option><option value="power">BLS periodogram</option></select></label>
+<label for="period">Folding period <output id="period-label"></output><input id="period" type="range" step=".001"></label>
+<label for="fold-width">Transit window<select id="fold-width"><option value=".1">±2.4 hours</option><option value=".2" selected>±4.8 hours</option><option value=".4">±9.6 hours</option></select></label>
+<button id="reset" type="button">Use BLS period</button><button id="export" class="primary" type="button">Export chart CSV</button></div><div class="panel"><dl class="kpis"><div><dt>BLS peak period</dt><dd id="best"></dd></div><div><dt>Box depth ± formal SE</dt><dd id="depth"></dd></div><div><dt>Catalog disposition</dt><dd id="disposition"></dd></div></dl>
+<figure class="figure"><canvas id="chart" class="chart" role="img" aria-label="Kepler light curve or periodogram for the selected target"></canvas><figcaption id="chart-desc"></figcaption></figure>
+<p class="muted" id="case-detail"></p></div></section>
+<section class="findings" id="evidence"><h2>Held-out target results</h2><p class="muted">Recovered candidates pass the calibration threshold and land within 3% of the injected period. Intervals resample stars.</p>
+<div class="scroller"><table id="metrics"><caption>Kepler Q1 injection and recovery</caption></table></div>
+<p class="note">False alarms use trials with zero artificial transits. Known archive examples are separate from the injection results. The fitted depth error is conditional on a fixed box and omits model, detrending, and period-search uncertainty.</p></section>
+</div>
+</main>
+<footer>AstraForge Labs · Scientific research portfolio</footer>
+</body></html>

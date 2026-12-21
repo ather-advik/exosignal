@@ -1,0 +1,3 @@
+# Prior Transit Lab prototype
+
+The available local Transit Lab documents a dependency-free grid scan on synthetic dips, an isolated-dip baseline, an off-grid study and a held-out Kepler example. ExoSignal extends the scientific question to real Kepler background stars, independently grouped training/calibration/evaluation, weighted BLS, a learned re-ranker, and case studies across confirmed and false-positive KOIs. Both analyze periodic dips, and one confirmed archive example can overlap. Keep those roles explicit when describing originality. The prior prototype was left in its original workspace.

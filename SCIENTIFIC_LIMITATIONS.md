@@ -1,0 +1,3 @@
+# Scientific limitations
+
+Only nine held-out background stars, one short quarter, selected control IDs and idealized injected shapes. Null backgrounds may contain unknown astrophysical signals. Reported shot-noise weights neglect correlations and detrending uncertainty. Zero observed null flags and degenerate bootstrap bands for those cells do not establish zero population false alarms. The added-noise conditions repeat the same stars. Logistic re-ranking accepts or rejects the top BLS candidate and cannot repair a period alias. Catalog flags and odd/even depth differences need follow-up and are not planet classifications. Both confirmed examples have high formal odd/even statistics, showing that those statistics alone can mislead.
