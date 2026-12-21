@@ -1,5 +1,7 @@
 # ProofLab
 
+[Public source](https://github.com/ather-advik/prooflab) · [Interactive workbench](https://ather-advik.github.io/prooflab/)
+
 When does division by the number of rotations fail for circular binary patterns with no adjacent ones?
 
 All 119 independent counts agreed. The earliest counterexample found in the declared domain was length 4, weight 2. Dividing the labeled count by 4 predicts 1/2, while both exact algorithms found one orbit. The module is staged for AxiomForge integration review.
@@ -24,4 +26,4 @@ Run `python -m http.server 8000 --bind 127.0.0.1 --directory frontend` and open 
 | Verification | [Reproducibility](REPRODUCIBILITY.md) · [Project status](PROJECT_STATUS.md) |
 | Learning | [Student guide](learning/GUIDE.md) · [Demo script](submission/DEMO.md) |
 
-The code uses an MIT license. Dataset terms and attribution are listed separately. Public release awaits owner approval and account setup.
+The code uses an MIT license. Dataset terms and attribution are listed separately. This is a public research pilot. Read the scientific limitations, data-source notes and contribution record before reusing its results.

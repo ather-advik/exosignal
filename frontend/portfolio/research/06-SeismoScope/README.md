@@ -1,5 +1,7 @@
 # SeismoScope
 
+[Public source](https://github.com/ather-advik/seismoscope) · [Interactive workbench](https://ather-advik.github.io/seismoscope/)
+
 Which window detector recovers artificial pulses on held-out background segments from an authentic broadband seismic trace?
 
 At peak scale 3, STA/LTA recovered 1/7 with zero null alarms, versus logistic 7/7 with one null alarm. Modeled P and S arrivals were about 1566 and 2156 seconds after segment start. Those times are model predictions.
@@ -24,4 +26,4 @@ Run `python -m http.server 8000 --bind 127.0.0.1 --directory frontend` and open 
 | Verification | [Reproducibility](REPRODUCIBILITY.md) · [Project status](PROJECT_STATUS.md) |
 | Learning | [Student guide](learning/GUIDE.md) · [Demo script](submission/DEMO.md) |
 
-The code uses an MIT license. Dataset terms and attribution are listed separately. Public release awaits owner approval and account setup.
+The code uses an MIT license. Dataset terms and attribution are listed separately. This is a public research pilot. Read the scientific limitations, data-source notes and contribution record before reusing its results.

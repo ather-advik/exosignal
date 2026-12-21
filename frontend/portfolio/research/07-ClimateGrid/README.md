@@ -1,5 +1,7 @@
 # ClimateGrid
 
+[Public source](https://github.com/ather-advik/climategrid) · [Interactive workbench](https://ather-advik.github.io/climategrid/)
+
 How do geographic aggregation, observation period and slope estimator affect estimated temperature anomaly trends?
 
 Global OLS trend estimates were 0.0831 °C/decade for 1880–2025 and 0.2443 °C/decade for 1995–2025. The 1995–2025 northern and southern hemisphere estimates were 0.3339 and 0.1537 °C/decade.
@@ -24,4 +26,4 @@ Run `python -m http.server 8000 --bind 127.0.0.1 --directory frontend` and open 
 | Verification | [Reproducibility](REPRODUCIBILITY.md) · [Project status](PROJECT_STATUS.md) |
 | Learning | [Student guide](learning/GUIDE.md) · [Demo script](submission/DEMO.md) |
 
-The code uses an MIT license. Dataset terms and attribution are listed separately. Public release awaits owner approval and account setup.
+The code uses an MIT license. Dataset terms and attribution are listed separately. This is a public research pilot. Read the scientific limitations, data-source notes and contribution record before reusing its results.
