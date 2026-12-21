@@ -1,5 +1,7 @@
 # ExoSignal
 
+[Public source](https://github.com/ather-advik/exosignal) · [Interactive workbench](https://ather-advik.github.io/exosignal/)
+
 [Browse the combined AstraForge Labs portfolio](https://ather-advik.github.io/exosignal/portfolio/).
 
 Under which noise conditions do weighted BLS and a supervised BLS re-ranker recover injected transit periods on unseen Kepler targets?
