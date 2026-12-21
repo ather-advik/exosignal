@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-12-21T12:00:13.231571+00:00",
+  "operator": "Codex assistant; student execution and personal prediction pending",
+  "python": "Python 3.12 virtual environment (local path redacted)",
+  "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "manifest_sha256": "582634c7ba4013098664ff939675a1a68b8556defb999cd6808cdc930ed39f2a",
+  "experiment_sha256": "7524c73a0bdb3d86e7456e60d888ac182fd1ebcb96c0ca30ef57c7f2130ef199",
+  "source_original_sha256": "3b33345b49729a7b272ccc89c528c2a8e281e0fb770cfdb4cc02239e90cd8f63",
+  "windows_cadences": [
+    73,
+    37,
+    145
+  ]
+}

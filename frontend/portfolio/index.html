@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AstraForge Labs</title><link rel="stylesheet" href="lab.css"></head><body class="portfolio">
+<a class="skip" href="#main">Skip to research</a>
+<header><div class="mast"><a class="brand" href="./">AstraForge Labs</a>
+<nav aria-label="Portfolio"><a href="#transit-study">Featured experiment</a><a href="#research">Projects</a><a href="#contributions">Contributions</a></nav></div></header>
+<main id="main"><div class="hero"><div class="kicker">Independent scientific computing</div>
+<h1>AstraForge<br>Labs</h1><p class="lede">Experiments in scientific computing, from finding faint signals in Kepler data to testing where airfoil models disagree with wind-tunnel measurements.</p></div>
+<section class="findings" id="transit-study">
+<h2>Can a transit detector recover a period on stars it has never seen?</h2>
+<p>In a test on nine held-out Kepler stars, the ExoSignal classifier recovered 25 of 54 injected periods at 500 ppm of added noise. Box Least Squares alone recovered 13. At 2,000 ppm the counts fell to one and zero, respectively.</p>
+<p>A follow-up changed the detrending window. A shorter window recovered two more injected periods at 500 ppm, but also produced four null alarms where the original setting produced none. The comparison shows how a preprocessing choice can shift both sensitivity and reliability.</p>
+<p><a href="labs/01-ExoSignal/">Inspect the light curves and results</a> · <a href="research/01-ExoSignal/student_followup/RESEARCH_BRIEF.md">Read the follow-up</a> · <a href="research/01-ExoSignal/REPRODUCIBILITY.md">Reproduce the experiment</a> · <a href="research/01-ExoSignal/AI_DISCLOSURE.md">Contribution record</a></p>
+</section>
+<section id="research"><h2>Research workbenches</h2><div class="project-grid">
+<article class="project-card"><div class="tag">Transit photometry</div>
+<h3>ExoSignal</h3><p>Under which noise conditions do weighted BLS and a supervised BLS re-ranker recover injected transit periods on unseen Kepler targets?</p><img src="figures/01-ExoSignal-noise-recovery.png" alt="Kepler Q1 photometry and weighted box least squares comparison figure" loading="lazy">
+<a href="labs/01-ExoSignal/">Open ExoSignal</a>
+<a href="research/01-ExoSignal/research/poster.html">Research poster</a>
+<a href="research/01-ExoSignal/research/manuscript.tex" download>Manuscript source</a>
+<a href="research/01-ExoSignal/REPRODUCIBILITY.md">Reproduce the results</a>
+<a href="research/01-ExoSignal/SCIENTIFIC_LIMITATIONS.md">Scientific limitations</a></article>
+<article class="project-card"><div class="tag">Optical astronomy</div>
+<h3>AsteroidWatch</h3><p>How do source brightness, motion and pixel noise affect repeatable detection of linear tracks in difference images?</p><img src="figures/02-AsteroidWatch-injection-recovery.png" alt="Registration, difference imaging and linear motion comparison figure" loading="lazy">
+<a href="labs/02-AsteroidWatch/">Open AsteroidWatch</a>
+<a href="research/02-AsteroidWatch/research/poster.html">Research poster</a>
+<a href="research/02-AsteroidWatch/research/manuscript.tex" download>Manuscript source</a>
+<a href="research/02-AsteroidWatch/REPRODUCIBILITY.md">Reproduce the results</a>
+<a href="research/02-AsteroidWatch/SCIENTIFIC_LIMITATIONS.md">Scientific limitations</a></article>
+<article class="project-card"><div class="tag">Aerodynamics</div>
+<h3>AeroFlux</h3><p>How do section geometry and incidence affect lift, pressure, and a documented skin-friction efficiency proxy in attached flow?</p><img src="figures/03-AeroFlux-validation.png" alt="Four-digit NACA section modeling comparison figure" loading="lazy">
+<a href="labs/03-AeroFlux/">Open AeroFlux</a>
+<a href="research/03-AeroFlux/research/poster.html">Research poster</a>
+<a href="research/03-AeroFlux/research/manuscript.tex" download>Manuscript source</a>
+<a href="research/03-AeroFlux/REPRODUCIBILITY.md">Reproduce the results</a>
+<a href="research/03-AeroFlux/SCIENTIFIC_LIMITATIONS.md">Scientific limitations</a></article>
+<article class="project-card"><div class="tag">Discrete mathematics</div>
+<h3>ProofLab</h3><p>When does division by the number of rotations fail for circular binary patterns with no adjacent ones?</p><img src="figures/04-ProofLab-necklace-counts.png" alt="Exact orbit counting and counterexample checking comparison figure" loading="lazy">
+<a href="labs/04-ProofLab/">Open ProofLab</a>
+<a href="research/04-ProofLab/research/poster.html">Research poster</a>
+<a href="research/04-ProofLab/research/manuscript.tex" download>Manuscript source</a>
+<a href="research/04-ProofLab/REPRODUCIBILITY.md">Reproduce the results</a>
+<a href="research/04-ProofLab/SCIENTIFIC_LIMITATIONS.md">Scientific limitations</a></article>
+<article class="project-card"><div class="tag">Quantum information</div>
+<h3>QuantumBench</h3><p>How does single-wire Pauli noise change fidelity and marked-state probability as circuit structure changes?</p><img src="figures/05-QuantumBench-noise-sweep.png" alt="Bell, Fourier and amplitude-amplification noise sweeps comparison figure" loading="lazy">
+<a href="labs/05-QuantumBench/">Open QuantumBench</a>
+<a href="research/05-QuantumBench/research/poster.html">Research poster</a>
+<a href="research/05-QuantumBench/research/manuscript.tex" download>Manuscript source</a>
+<a href="research/05-QuantumBench/REPRODUCIBILITY.md">Reproduce the results</a>
+<a href="research/05-QuantumBench/SCIENTIFIC_LIMITATIONS.md">Scientific limitations</a></article>
+<article class="project-card"><div class="tag">Geophysics</div>
+<h3>SeismoScope</h3><p>Which window detector recovers artificial pulses on held-out background segments from an authentic broadband seismic trace?</p><img src="figures/06-SeismoScope-maule-waveform.png" alt="Historical waveform filtering and detector comparison comparison figure" loading="lazy">
+<a href="labs/06-SeismoScope/">Open SeismoScope</a>
+<a href="research/06-SeismoScope/research/poster.html">Research poster</a>
+<a href="research/06-SeismoScope/research/manuscript.tex" download>Manuscript source</a>
+<a href="research/06-SeismoScope/REPRODUCIBILITY.md">Reproduce the results</a>
+<a href="research/06-SeismoScope/SCIENTIFIC_LIMITATIONS.md">Scientific limitations</a></article>
+<article class="project-card"><div class="tag">Climate statistics</div>
+<h3>ClimateGrid</h3><p>How do geographic aggregation, observation period and slope estimator affect estimated temperature anomaly trends?</p><img src="figures/07-ClimateGrid-trend-comparison.png" alt="GISTEMP anomaly trends and sensitivity to analysis windows comparison figure" loading="lazy">
+<a href="labs/07-ClimateGrid/">Open ClimateGrid</a>
+<a href="research/07-ClimateGrid/research/poster.html">Research poster</a>
+<a href="research/07-ClimateGrid/research/manuscript.tex" download>Manuscript source</a>
+<a href="research/07-ClimateGrid/REPRODUCIBILITY.md">Reproduce the results</a>
+<a href="research/07-ClimateGrid/SCIENTIFIC_LIMITATIONS.md">Scientific limitations</a></article>
+<article class="project-card"><div class="tag">Computational neuroscience</div>
+<h3>NeuralDynamics</h3><p>How do membrane model complexity and integration choice affect simulated voltage traces and spike timing?</p><img src="figures/08-NeuralDynamics-integrator-comparison.png" alt="Membrane model accuracy, stability and spike timing comparison figure" loading="lazy">
+<a href="labs/08-NeuralDynamics/">Open NeuralDynamics</a>
+<a href="research/08-NeuralDynamics/research/poster.html">Research poster</a>
+<a href="research/08-NeuralDynamics/research/manuscript.tex" download>Manuscript source</a>
+<a href="research/08-NeuralDynamics/REPRODUCIBILITY.md">Reproduce the results</a>
+<a href="research/08-NeuralDynamics/SCIENTIFIC_LIMITATIONS.md">Scientific limitations</a></article>
+<article class="project-card"><div class="tag">Computational plasma physics</div>
+<h3>FusionLab</h3><p>How do prescribed field geometry and numerical integration change apparent particle confinement in a simplified magnetic mirror?</p><img src="figures/09-FusionLab-particle-validation.png" alt="Magnetic mirror trajectories and integration invariants comparison figure" loading="lazy">
+<a href="labs/09-FusionLab/">Open FusionLab</a>
+<a href="research/09-FusionLab/research/poster.html">Research poster</a>
+<a href="research/09-FusionLab/research/manuscript.tex" download>Manuscript source</a>
+<a href="research/09-FusionLab/REPRODUCIBILITY.md">Reproduce the results</a>
+<a href="research/09-FusionLab/SCIENTIFIC_LIMITATIONS.md">Scientific limitations</a></article>
+<article class="project-card"><div class="tag">Numerical analysis</div>
+<h3>MathCore</h3><p>When do familiar numerical error indicators track the true error, and when can they be misleading?</p><img src="figures/10-MathCore-numerical-stability.png" alt="Traceable approximation errors and stable numerical references comparison figure" loading="lazy">
+<a href="labs/10-MathCore/">Open MathCore</a>
+<a href="research/10-MathCore/research/poster.html">Research poster</a>
+<a href="research/10-MathCore/research/manuscript.tex" download>Manuscript source</a>
+<a href="research/10-MathCore/REPRODUCIBILITY.md">Reproduce the results</a>
+<a href="research/10-MathCore/SCIENTIFIC_LIMITATIONS.md">Scientific limitations</a></article>
+</div></section>
+<section class="findings" id="progress"><h2>Research progress</h2>
+<p><time datetime="2026-12-21">21 December 2026</time> · First local pilots and validation runs.</p>
+<p class="muted">Repository publication, archive deposits, independent evaluation, and external recognition are pending.</p></section>
+<section class="findings" id="contributions"><h2>Contributions</h2>
+<p class="muted">Each project documents how its results were produced. The project records track contributions, independent replication and external review.</p></section>
+</main><footer>AstraForge Labs · Research portfolio</footer></body></html>

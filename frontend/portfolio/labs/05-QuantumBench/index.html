@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>QuantumBench · AstraForge Labs</title><link rel="stylesheet" href="lab.css"><script type="module" src="app.js"></script><script type="module" src="builder.js"></script></head>
+<body class="quantum"><a class="skip" href="#main">Skip to laboratory</a>
+<header><div class="mast"><a class="brand" href="./">AstraForge Labs / QuantumBench</a><nav aria-label="Page"><a href="../../">Portfolio</a><a href="#workbench">Workbench</a><a href="#evidence">Validation</a><a href="https://learning.quantum.ibm.com/">Source</a></nav></div></header>
+<main id="main"><div class="hero"><div class="kicker">Quantum simulation / Circuit noise</div><h1>QuantumBench</h1><p class="lede">Inspect output probabilities for Bell preparation, a Fourier transform, and a toy amplitude-amplification circuit under simulated Pauli noise.</p></div>
+<p id="status" role="status">Loading experimental results…</p><div id="app" hidden>
+<section id="workbench" class="workbench" aria-label="Experiment controls">
+<div id="filters" class="controls"><h2>Experiment settings</h2></div>
+<div class="panel"><dl id="stats" class="kpis"></dl><figure class="figure">
+<canvas id="chart" role="img" class="chart" aria-label="Scientific result for the current experiment settings"></canvas>
+<figcaption id="chart-caption"></figcaption></figure><p id="state-status" role="status"></p><button id="export" type="button" class="primary">Export plotted data</button></div></section>
+<section id="evidence" class="findings"><h2>Experimental comparison</h2><p class="muted" id="lab-note"></p><div class="scroller"><table id="metrics"><caption>Recorded results</caption></table></div></section>
+<section class="findings" id="builder"><h2>Build a noiseless circuit</h2>
+<p class="muted">Enter one operation per line. Gates: H, X, Z, S, CX and SWAP. Qubit zero is the most significant basis bit. CX takes control then target.</p>
+<form id="circuit-form"><label for="qubits">Qubits<input id="qubits" type="number" min="1" max="6" step="1" value="2"></label>
+<label for="circuit-source">Circuit operations<textarea id="circuit-source" maxlength="1800" rows="5" spellcheck="false">H 0
+CX 0 1</textarea></label><button class="primary" type="submit">Simulate circuit</button></form>
+<p id="builder-error" role="status"></p>
+<div class="scroller"><table id="outcomes"><caption>Ideal measurement probabilities</caption></table></div>
+<button id="builder-export" type="button">Export circuit probabilities</button></section></div></main>
+<footer>AstraForge Labs · Research workbenches</footer></body></html>

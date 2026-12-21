@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>AsteroidWatch · AstraForge Labs</title>
+<link rel="stylesheet" href="./lab.css">
+<script type="module" src="./app.js"></script>
+</head>
+<body class="asteroid">
+<a class="skip" href="#main">Skip to laboratory</a>
+<header><div class="mast"><a class="brand" href="./">AstraForge Labs / AsteroidWatch</a><nav aria-label="Page"><a href="../../">Portfolio</a><a href="#workbench">Workbench</a><a href="#evidence">Validation</a><a href="https://iasc.cosmosearch.org/Home/Astrometrica">Data source</a></nav></div></header>
+<main id="main">
+<div class="hero"><div class="kicker">Optical astronomy / Difference imaging</div><h1>AsteroidWatch</h1><p class="lede">Follow injected moving sources through a sequence of registered exposures and see when a two-frame match becomes a reliable tracklet.</p></div>
+<p id="status" role="status">Loading experimental results…</p>
+<div id="app" hidden>
+<section class="workbench" id="workbench" aria-label="AsteroidWatch workbench"><div class="controls"><h2>Injection controls</h2>
+<label for="amplitude">Source peak (counts)<select id="amplitude"></select></label>
+<label for="speed">Motion (pixels / exposure)<select id="speed"></select></label>
+<label for="noise">Pixel noise (counts RMS)<select id="noise"></select></label>
+<label for="frame">Exposure <output id="frame-label"></output><input id="frame" type="range" min="0" max="3" value="0" step="1"></label>
+<label for="overlay">Trajectory overlay<select id="overlay"><option value="both">Candidate and truth</option><option value="track">Candidate</option><option value="off">Off</option></select></label>
+<button id="export" class="primary" type="button">Export trajectories CSV</button></div><div class="panel"><dl class="kpis"><div><dt>Four-frame candidates</dt><dd id="count"></dd></div><div><dt>Best candidate speed</dt><dd id="best"></dd></div><div><dt>Alignment shift (x, y)</dt><dd id="shift"></dd></div></dl>
+<div class="imaging"><figure class="figure"><canvas id="aligned" class="image-canvas" role="img" aria-label="Simulated image after registration"></canvas><figcaption>Registered exposure</figcaption></figure>
+<figure class="figure"><canvas id="difference" class="image-canvas" role="img" aria-label="Difference image with candidate and injected trajectories"></canvas><figcaption>Difference image · solid candidate, dashed injected truth</figcaption></figure></div>
+<p class="muted" id="summary" aria-live="polite"></p></div></section>
+<section class="findings" id="evidence"><h2>Recovery and false alarms</h2><p class="muted">Results update with the selected brightness, motion and noise. Each table cell uses independent seeded scenes.</p>
+<div class="scroller"><table id="metrics"><caption>Recovery within two pixels in every exposure</caption></table></div>
+<p class="note">The image workbench uses simulated sources, sky backgrounds, dithers and detector artifacts. Translations, equal cadence, and near-linear motion bound what this pilot can establish. Candidate tracks are research output.</p></section>
+<section class="findings" id="observed-comparison"><h2>Observed-background check</h2><p class="muted">Injections into one Pan-STARRS cutout had 2/24, 9/24, and 6/24 recoveries as the injected peak increased. Four supplied FITS headers failed internal checksum or data-sum verification. This descriptive run used the downloaded practice cutout and did not verify a known-object identification.</p>
+<figure class="figure evidence-image"><img src="observed-background.png" alt="Pan-STARRS registered difference cutout and injection recovery fractions with Wilson intervals." loading="lazy"></figure></section>
+</div>
+</main>
+<footer>AstraForge Labs · Scientific research portfolio</footer>
+</body></html>

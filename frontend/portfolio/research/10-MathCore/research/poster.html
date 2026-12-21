@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>MathCore · Research poster</title>
+<style>
+*{box-sizing:border-box}body{font:17px/1.45 'Segoe UI',sans-serif;color:#182936;background:#edf3f4;margin:0}
+article{max-width:1200px;margin:auto;background:#fff;padding:clamp(18px,4vw,54px)}
+header{border-top:10px solid #0f6671;border-bottom:1px solid #adc5cb;padding:14px 0}
+h1{font:4rem/1 Georgia,serif;margin:0 .02em;letter-spacing:-.06em}h2{color:#184b57}
+p{margin:.5em 0}figure{margin:24px 0}img{width:100%;display:block}figcaption,footer{font-size:.85em}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+@media(max-width:720px){.grid{grid-template-columns:1fr}}
+@page{size:A3 landscape;margin:15mm}@media print{article{padding:0}section,figure{break-inside:avoid}}
+</style></head><body><article>
+<header><p>AstraForge Labs · Numerical analysis</p><h1>MathCore</h1><p>When do familiar numerical error indicators track the true error, and when can they be misleading?</p></header>
+<div class="grid"><section><h2>Experiment</h2><p>Implement bisection, Simpson with paired grids, RK4, golden-section search, backward residual and Welford variance. Compare with known analytical values and SciPy APIs. Measure forward and backward errors on Hilbert systems and test an off-grid narrow Gaussian.</p></section>
+<section><h2>Results</h2><p>Bisection enclosed sqrt(2) with half-width 5.82e-11. With eight base intervals, the narrow Gaussian integral error was about 0.01315 while the grid estimate was 1.26e-5. The order-12 Hilbert solve showed forward infinity error 0.276 with backward residual about 6.40e-17.</p></section></div>
+<figure><img src="../figures/numerical-stability.png" alt="Measured experimental comparisons"><figcaption>Results from the experiment described above.</figcaption></figure>
+<section><h2>Limitations</h2><p>The bisection bound depends on sign change and continuity. Simpson error estimates depend on smoothness and resolution. Conditioning examples are small floating-point systems, and timings will vary by hardware. The library scope is educational and intentionally scalar where specified.</p></section>
+<footer>AstraForge Labs · <a href="https://docs.scipy.org/doc/scipy/reference/">Primary data source</a></footer>
+</article></body></html>

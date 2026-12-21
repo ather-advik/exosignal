@@ -1,0 +1,3 @@
+# Scientific limitations
+
+Simulated scenes use an ideal translation and nearly Gaussian PSFs. Slow or stationary targets are absorbed into the reference median. A failed intermediate exposure can reject a real moving object. The threshold, peak cap, edge mask and per-frame PSF influence recovery. Relative pixel positions do not establish calibrated astrometry or an orbit. Four-frame statistics are for the stated simulator and should not be extrapolated to a survey. The single observed cutout cannot measure field-to-field generalization. 4 of four FITS frames had an internal checksum or data-sum mismatch. The archive member passed ZIP CRC and file hashes were recorded. Independent known-object validation is pending.

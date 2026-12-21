@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>ProofLab · Research poster</title>
+<style>
+*{box-sizing:border-box}body{font:17px/1.45 'Segoe UI',sans-serif;color:#182936;background:#edf3f4;margin:0}
+article{max-width:1200px;margin:auto;background:#fff;padding:clamp(18px,4vw,54px)}
+header{border-top:10px solid #0f6671;border-bottom:1px solid #adc5cb;padding:14px 0}
+h1{font:4rem/1 Georgia,serif;margin:0 .02em;letter-spacing:-.06em}h2{color:#184b57}
+p{margin:.5em 0}figure{margin:24px 0}img{width:100%;display:block}figcaption,footer{font-size:.85em}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+@media(max-width:720px){.grid{grid-template-columns:1fr}}
+@page{size:A3 landscape;margin:15mm}@media print{article{padding:0}section,figure{break-inside:avoid}}
+</style></head><body><article>
+<header><p>AstraForge Labs · Discrete mathematics</p><h1>ProofLab</h1><p>When does division by the number of rotations fail for circular binary patterns with no adjacent ones?</p></header>
+<div class="grid"><section><h2>Experiment</h2><p>Compare Burnside fixed-point counts with exhaustive rotation canonicalization for 119 length/weight settings. Search the reduced domain for a counterexample and compare a closed weight-two expression with the fixed-point sum.</p></section>
+<section><h2>Results</h2><p>All 119 independent counts agreed. The earliest counterexample found in the declared domain was length 4, weight 2. Dividing the labeled count by 4 predicts 1/2, while both exact algorithms found one orbit. The module is staged for AxiomForge integration review.</p></section></div>
+<figure><img src="../figures/necklace-counts.png" alt="Measured experimental comparisons"><figcaption>Results from the experiment described above.</figcaption></figure>
+<section><h2>Limitations</h2><p>The computed set is restricted to binary circular necklaces with an adjacency constraint. The experiment does not establish sequence novelty or give proofs for new conjectures. Existing AxiomForge source and a license-compatible integration target still require verification.</p></section>
+<footer>AstraForge Labs · <a href="https://encyclopediaofmath.org/wiki/Burnside_Lemma">Primary data source</a></footer>
+</article></body></html>

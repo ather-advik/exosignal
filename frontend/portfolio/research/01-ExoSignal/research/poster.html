@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>ExoSignal · Research poster</title>
+<style>
+*{box-sizing:border-box}body{font:17px/1.45 'Segoe UI',sans-serif;color:#182936;background:#edf3f4;margin:0}
+article{max-width:1200px;margin:auto;background:#fff;padding:clamp(18px,4vw,54px)}
+header{border-top:10px solid #0f6671;border-bottom:1px solid #adc5cb;padding:14px 0}
+h1{font:4rem/1 Georgia,serif;margin:0 .02em;letter-spacing:-.06em}h2{color:#184b57}
+p{margin:.5em 0}figure{margin:24px 0}img{width:100%;display:block}figcaption,footer{font-size:.85em}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+@media(max-width:720px){.grid{grid-template-columns:1fr}}
+@page{size:A3 landscape;margin:15mm}@media print{article{padding:0}section,figure{break-inside:avoid}}
+</style></head><body><article>
+<header><p>AstraForge Labs · Transit photometry</p><h1>ExoSignal</h1><p>Under which noise conditions do weighted BLS and a supervised BLS re-ranker recover injected transit periods on unseen Kepler targets?</p></header>
+<div class="grid"><section><h2>Experiment</h2><p>Use 24 control stars in disjoint 9/6/9 training, calibration and test partitions. Separately inspect four labeled KOIs. Keep finite quality-zero cadences, divide by median flux and detrend gap-separated segments with a 73-cadence median. Inject trapezoids at randomized periods from 0.8 to 7.0 days, durations from 0.075 to 0.16 days, and log-uniform depths from 140 to 2,400 ppm. For each star, noise setting and repeat, produce a null and an injection with independent white-noise draws. Search 0.65–7.5 days over three candidate durations. Fit a scaled logistic classifier on six BLS summaries using training stars and tune both cuts at the conservative 95th percentile of null calibration scores. Measure a correct flag only when the top BLS period differs from injected truth by less than 3%. Resample whole held-out stars for 1,000 percentile intervals, conditional on fixed cuts and trained parameters.</p></section>
+<section><h2>Results</h2><p>At 0 and 500 ppm, BLS recovered 36/54 and 13/54 periods. Logistic re-ranking recovered 45/54 and 25/54, with 100% and 92.6% precision. At 2,000 ppm it recovered 1/54 with 50% precision, while BLS produced zero flags. Neither method flagged a null in the held-out sample. In the archive cases, KIC 8191672 yielded 3.552 days versus the 3.548-day catalog value. The 0.798-day peak for KIC 1433962 shows an approximately half-period alias of the false-positive KOI.</p></section></div>
+<figure><img src="../figures/noise-recovery.png" alt="Measured experimental comparisons"><figcaption>Results from the experiment described above.</figcaption></figure>
+<section><h2>Limitations</h2><p>Only nine held-out background stars, one short quarter, selected control IDs and idealized injected shapes. Null backgrounds may contain unknown astrophysical signals. Reported shot-noise weights neglect correlations and detrending uncertainty. Zero observed null flags and degenerate bootstrap bands for those cells do not establish zero population false alarms. The added-noise conditions repeat the same stars. Logistic re-ranking accepts or rejects the top BLS candidate and cannot repair a period alias. Catalog flags and odd/even depth differences need follow-up and are not planet classifications. Both confirmed examples have high formal odd/even statistics, showing that those statistics alone can mislead.</p></section>
+<footer>AstraForge Labs · <a href="https://archive.stsci.edu/missions-and-data/kepler">Primary data source</a></footer>
+</article></body></html>

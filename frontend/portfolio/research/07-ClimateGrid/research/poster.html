@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>ClimateGrid · Research poster</title>
+<style>
+*{box-sizing:border-box}body{font:17px/1.45 'Segoe UI',sans-serif;color:#182936;background:#edf3f4;margin:0}
+article{max-width:1200px;margin:auto;background:#fff;padding:clamp(18px,4vw,54px)}
+header{border-top:10px solid #0f6671;border-bottom:1px solid #adc5cb;padding:14px 0}
+h1{font:4rem/1 Georgia,serif;margin:0 .02em;letter-spacing:-.06em}h2{color:#184b57}
+p{margin:.5em 0}figure{margin:24px 0}img{width:100%;display:block}figcaption,footer{font-size:.85em}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+@media(max-width:720px){.grid{grid-template-columns:1fr}}
+@page{size:A3 landscape;margin:15mm}@media print{article{padding:0}section,figure{break-inside:avoid}}
+</style></head><body><article>
+<header><p>AstraForge Labs · Climate statistics</p><h1>ClimateGrid</h1><p>How do geographic aggregation, observation period and slope estimator affect estimated temperature anomaly trends?</p></header>
+<div class="grid"><section><h2>Experiment</h2><p>Analyze annual anomalies for 1880, 1951, 1970 or 1995 through 2025. Compare ordinary least squares and Theil–Sen. Construct 1,200 circular block-residual bootstrap slopes using five-year blocks. Compute a monthly residual cycle after subtracting a centered moving average. Compare eight latitude-zone series at the 1995–2025 window.</p></section>
+<section><h2>Results</h2><p>Global OLS trend estimates were 0.0831 °C/decade for 1880–2025 and 0.2443 °C/decade for 1995–2025. The 1995–2025 northern and southern hemisphere estimates were 0.3339 and 0.1537 °C/decade.</p></section></div>
+<figure><img src="../figures/trend-comparison.png" alt="Measured experimental comparisons"><figcaption>Results from the experiment described above.</figcaption></figure>
+<section><h2>Limitations</h2><p>The bootstrap is conditional on one data product, a linear fit and the block design. It omits measurement and coverage uncertainty. Agreement or divergence across regions and windows provides descriptive evidence, and does not identify physical causes. Hemispheres and bands are aggregate observations.</p></section>
+<footer>AstraForge Labs · <a href="https://data.giss.nasa.gov/gistemp/data_v4.html">Primary data source</a></footer>
+</article></body></html>

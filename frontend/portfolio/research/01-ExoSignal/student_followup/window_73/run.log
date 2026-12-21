@@ -1,0 +1,226 @@
+UTC start: 2026-12-21T12:00:25.747094+00:00
+Command: python experiments/run.py
+
+{
+  "trials": 864,
+  "metrics": [
+    {
+      "noise_ppm": 0,
+      "method": "BLS",
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "false_alarm": 0.0,
+      "tp": 36,
+      "flags": 36,
+      "injections": 54,
+      "negative_examples": 54,
+      "precision_95": [
+        1.0,
+        1.0
+      ],
+      "precision_bootstrap_defined": 1000,
+      "recall_95": [
+        0.5550925925925927,
+        0.7962962962962963
+      ],
+      "recall_bootstrap_defined": 1000,
+      "false_alarm_95": [
+        0.0,
+        0.0
+      ],
+      "false_alarm_bootstrap_defined": 1000
+    },
+    {
+      "noise_ppm": 0,
+      "method": "BLS + logistic",
+      "precision": 1.0,
+      "recall": 0.8333333333333334,
+      "false_alarm": 0.0,
+      "tp": 45,
+      "flags": 45,
+      "injections": 54,
+      "negative_examples": 54,
+      "precision_95": [
+        1.0,
+        1.0
+      ],
+      "precision_bootstrap_defined": 1000,
+      "recall_95": [
+        0.7407407407407407,
+        0.9259259259259259
+      ],
+      "recall_bootstrap_defined": 1000,
+      "false_alarm_95": [
+        0.0,
+        0.0
+      ],
+      "false_alarm_bootstrap_defined": 1000
+    },
+    {
+      "noise_ppm": 500,
+      "method": "BLS",
+      "precision": 1.0,
+      "recall": 0.24074074074074073,
+      "false_alarm": 0.0,
+      "tp": 13,
+      "flags": 13,
+      "injections": 54,
+      "negative_examples": 54,
+      "precision_95": [
+        1.0,
+        1.0
+      ],
+      "precision_bootstrap_defined": 1000,
+      "recall_95": [
+        0.12962962962962962,
+        0.37037037037037035
+      ],
+      "recall_bootstrap_defined": 1000,
+      "false_alarm_95": [
+        0.0,
+        0.0
+      ],
+      "false_alarm_bootstrap_defined": 1000
+    },
+    {
+      "noise_ppm": 500,
+      "method": "BLS + logistic",
+      "precision": 0.9259259259259259,
+      "recall": 0.46296296296296297,
+      "false_alarm": 0.0,
+      "tp": 25,
+      "flags": 27,
+      "injections": 54,
+      "negative_examples": 54,
+      "precision_95": [
+        0.8095238095238095,
+        1.0
+      ],
+      "precision_bootstrap_defined": 1000,
+      "recall_95": [
+        0.2962962962962963,
+        0.6296296296296297
+      ],
+      "recall_bootstrap_defined": 1000,
+      "false_alarm_95": [
+        0.0,
+        0.0
+      ],
+      "false_alarm_bootstrap_defined": 1000
+    },
+    {
+      "noise_ppm": 2000,
+      "method": "BLS",
+      "precision": null,
+      "recall": 0.0,
+      "false_alarm": 0.0,
+      "tp": 0,
+      "flags": 0,
+      "injections": 54,
+      "negative_examples": 54,
+      "precision_95": null,
+      "precision_bootstrap_defined": 0,
+      "recall_95": [
+        0.0,
+        0.0
+      ],
+      "recall_bootstrap_defined": 1000,
+      "false_alarm_95": [
+        0.0,
+        0.0
+      ],
+      "false_alarm_bootstrap_defined": 1000
+    },
+    {
+      "noise_ppm": 2000,
+      "method": "BLS + logistic",
+      "precision": 0.5,
+      "recall": 0.018518518518518517,
+      "false_alarm": 0.0,
+      "tp": 1,
+      "flags": 2,
+      "injections": 54,
+      "negative_examples": 54,
+      "precision_95": [
+        0.0,
+        1.0
+      ],
+      "precision_bootstrap_defined": 907,
+      "recall_95": [
+        0.0,
+        0.05555555555555555
+      ],
+      "recall_bootstrap_defined": 1000,
+      "false_alarm_95": [
+        0.0,
+        0.0
+      ],
+      "false_alarm_bootstrap_defined": 1000
+    }
+  ],
+  "cases": [
+    {
+      "kic": 10666592,
+      "period_d": 2.2068559658672995,
+      "depth_ppm": 5644.439772719698,
+      "catalog": {
+        "kepid": "10666592",
+        "kepoi_name": "K00002.01",
+        "koi_period": "2.204735417",
+        "koi_disposition": "CONFIRMED",
+        "koi_fpflag_nt": "0",
+        "koi_fpflag_ss": "1",
+        "koi_fpflag_co": "0",
+        "koi_fpflag_ec": "0"
+      }
+    },
+    {
+      "kic": 8191672,
+      "period_d": 3.551977267345495,
+      "depth_ppm": 6186.231549972119,
+      "catalog": {
+        "kepid": "8191672",
+        "kepoi_name": "K00018.01",
+        "koi_period": "3.548465446",
+        "koi_disposition": "CONFIRMED",
+        "koi_fpflag_nt": "0",
+        "koi_fpflag_ss": "1",
+        "koi_fpflag_co": "0",
+        "koi_fpflag_ec": "0"
+      }
+    },
+    {
+      "kic": 1433962,
+      "period_d": 0.7983182096383643,
+      "depth_ppm": 296.30910509034686,
+      "catalog": {
+        "kepid": "1433962",
+        "kepoi_name": "K00982.01",
+        "koi_period": "1.592633181",
+        "koi_disposition": "FALSE POSITIVE",
+        "koi_fpflag_nt": "0",
+        "koi_fpflag_ss": "1",
+        "koi_fpflag_co": "1",
+        "koi_fpflag_ec": "1"
+      }
+    },
+    {
+      "kic": 2014991,
+      "period_d": 0.6605310669778522,
+      "depth_ppm": 274.91530617738516,
+      "catalog": {
+        "kepid": "2014991",
+        "kepoi_name": "K02178.01",
+        "koi_period": "6.49676881",
+        "koi_disposition": "FALSE POSITIVE",
+        "koi_fpflag_nt": "0",
+        "koi_fpflag_ss": "1",
+        "koi_fpflag_co": "1",
+        "koi_fpflag_ec": "0"
+      }
+    }
+  ]
+}
+
+UTC end: 2026-12-21T12:00:53.276241+00:00
+Exit code: 0

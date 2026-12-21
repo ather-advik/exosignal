@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>AeroFlux · AstraForge Labs</title>
+<link rel="stylesheet" href="./lab.css">
+<script type="module" src="./app.js"></script>
+</head>
+<body class="aero">
+<a class="skip" href="#main">Skip to laboratory</a>
+<header><div class="mast"><a class="brand" href="./">AstraForge Labs / AeroFlux</a><nav aria-label="Page"><a href="../../">Portfolio</a><a href="#workbench">Workbench</a><a href="#evidence">Validation</a><a href="https://tmbwg.github.io/turbmodels/naca0012_val.html">Data source</a></nav></div></header>
+<main id="main">
+<div class="hero"><div class="kicker">Aerodynamics / Section analysis</div><h1>AeroFlux</h1><p class="lede">Explore how airfoil shape and incidence change surface pressure and lift. Compare the panel solution with wind-tunnel data before interpreting the design sweep.</p></div>
+<p id="status" role="status">Loading experimental results…</p>
+<div id="app" hidden>
+<section class="workbench" id="workbench" aria-label="AeroFlux workbench"><div class="controls"><h2>Section geometry</h2>
+<label for="camber">Maximum camber<select id="camber"></select></label>
+<label for="thickness">Maximum thickness<select id="thickness"></select></label>
+<label for="angle">Angle of attack <output id="angle-label"></output><input id="angle" type="range" min="-4" max="10" value="5" step="1"></label>
+<p class="help">120 panels. Camber station at 40% chord. Drag proxy at Reynolds number 6 million.</p>
+<button id="design" type="button">Load constrained design</button><button id="export" class="primary" type="button">Export pressure CSV</button></div><div class="panel"><dl class="kpis"><div><dt>Lift coefficient</dt><dd id="lift"></dd></div><div><dt>Skin-friction drag proxy</dt><dd id="drag"></dd></div><div><dt>Quarter-chord moment (CCW)</dt><dd id="moment"></dd></div></dl>
+<figure class="figure"><canvas id="foil" class="chart short" role="img" aria-label="Airfoil section geometry, with vertically expanded scale"></canvas><figcaption>Section outline with vertically expanded display.</figcaption></figure>
+<figure class="figure"><canvas id="pressure" class="chart" role="img" aria-label="Surface pressure coefficient at each chordwise station"></canvas><figcaption>Upper surface in teal. Lower surface in rust. Surface pressure follows the inviscid solver.</figcaption></figure></div></section>
+<section class="findings" id="evidence"><h2>Wind-tunnel comparison</h2>
+<p class="muted" id="validation"></p>
+<div class="scroller"><table id="reference"><caption>Ladson 80-grit tripped NACA 0012, Mach 0.15</caption></table></div>
+<p class="note" id="design-note"></p>
+<p class="note">Attached, inviscid, two-dimensional panel solution. Skin friction comes from a turbulent flat-plate proxy. Separation, stall, compressibility and profile drag require additional models.</p></section>
+<section class="findings" id="pressure-comparison"><h2>Measured upper-surface pressure</h2><p class="muted">A separate Gregory and O’Reilly comparison at Reynolds number 2.88 million gave Cp RMSE 0.0624 at zero degrees and 0.2728 at ten degrees.</p>
+<figure class="figure evidence-image"><img src="surface-pressure.png" alt="Panel-method and digitized upper pressure curves for a NACA 0012 airfoil at zero and ten degrees." loading="lazy"></figure></section>
+</div>
+</main>
+<footer>AstraForge Labs · Scientific research portfolio</footer>
+</body></html>
